@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**arpita25bec10070-jpg/arpita25bec10070-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍🎓 About Me
+- Name: Arpita Singh
+- Branch: Electronics and communication engineering 
+- Year: 1st year
 
-Here are some ideas to get you started:
+## 🚀 My Goal
+I am a student passionate about learning new technologies and improving my skills in programming and development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 What I Want to Learn
+I hope to learn more about coding, problem-solving, and building real-world projects that can help me grow in my career.
+
+## 🛠️ Skills 
+- Basics of Programming
+- Problem Solving
+- Learning Git & GitHub
